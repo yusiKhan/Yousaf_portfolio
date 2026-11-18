@@ -1,246 +1,578 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="Portfolio of Muhammad Yousaf Khan - Aspiring Data Scientist" />
-        <meta name="author" content="Muhammad Yousaf Khan" />
-        <title>Muhammad Yousaf Khan | Data Scientist Portfolio</title>
-        <link rel="icon" type="image/x-icon" href="static/img/favicon.ico" />
-        <!-- Font Awesome icons -->
-        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts -->
-        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
-        <!-- Core theme CSS -->
-        <link href="static/styles.css" rel="stylesheet" />
-    </head>
-    <body id="page-top">
-        <!-- Navigation -->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-            <a class="navbar-brand js-scroll-trigger" href="#page-top">
-                <span class="d-block d-lg-none">Muhammad Yousaf Khan</span>
-                <span class="d-none d-lg-block">
-                    <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="static/img/profile.jpg" alt="Profile Picture" />
-                </span>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#awards">Awards</a></li>
-                </ul>
-            </div>
-        </nav>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Muhammad Yousaf Khan — Data Scientist & Machine Learning Engineer. I help businesses turn data into decisions — and working ML models into live tools." />
+  <meta name="author" content="Muhammad Yousaf Khan" />
+  <meta property="og:title" content="Muhammad Yousaf Khan | Data Scientist & ML Engineer" />
+  <meta property="og:description" content="Data analysis, machine learning models and live ML web apps. Proof, not promises — see the live projects below." />
+  <meta property="og:type" content="website" />
+  <title>Muhammad Yousaf Khan | Data Scientist &amp; Machine Learning Engineer</title>
+  <link rel="icon" type="image/x-icon" href="static/img/favicon.ico" />
+  <style>
+    :root {
+      --navy: #0A2540;
+      --navy-2: #0E2E52;
+      --royal: #2563EB;
+      --royal-light: #3B82F6;
+      --cyan: #60CDFF;
+      --cyan-soft: #CFE3FF;
+      --ink: #12233A;
+      --muted: #54657C;
+      --line: #E3EAF3;
+      --bg: #F6F9FD;
+      --white: #FFFFFF;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(10, 37, 64, .10);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--royal); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    img { max-width: 100%; display: block; }
 
-        <!-- Page Content -->
-        <div class="container-fluid p-0">
-            <!-- About -->
-            <section class="resume-section" id="about">
-                <div class="resume-section-content">
-                    <h1 class="mb-0">
-                        <span class="text-primary">Muhammad Yousaf Khan</span>
-                    </h1>
-                    <div class="subheading mb-5">
-                        Mianwali, Punjab, Pakistan · +92-303-7160055 ·
-                        <a href="mailto:kyousaf733@email.com">kyousaf733@email.com</a>
-                    </div>
-                    <p class="lead mb-5">
-                        Hello! I’m <strong>Muhammad Yousaf Khan</strong>, a passionate <strong>Data Scientist</strong> with a solid background in
-                        <strong>Computer Science (MS + BS)</strong> and 7+ years of professional experience in teaching and mentoring.
-                        Over the last few years, I’ve transitioned into Data Science, building expertise in
-                        <strong>Python, Machine Learning, Deep Learning, SQL, Power BI, and Flask web development</strong>.
-                    </p>
-                    <div class="social-icons">
-                        <a class="social-icon" href="https://www.linkedin.com/in/yusi/"><i class="fab fa-linkedin-in"></i></a>
-                        <a class="social-icon" href="https://github.com/yusiKhan"><i class="fab fa-github"></i></a>
-                        <a class="social-icon" href="https://x.com/YousafKhan_yusi"><i class="fab fa-twitter"></i></a>
-                        <a class="social-icon" href="https://web.facebook.com/yousaf.khan.795263"><i class="fab fa-facebook-f"></i></a>
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
+    /* ---------- Nav ---------- */
+    header.nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(10, 37, 64, .96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid rgba(255, 255, 255, .08);
+    }
+    .nav-inner {
+      max-width: 1120px; margin: 0 auto; padding: 0 20px;
+      height: 62px; display: flex; align-items: center; justify-content: space-between;
+    }
+    .brand { color: #fff; font-weight: 800; font-size: 1.05rem; letter-spacing: .2px; }
+    .brand span { color: var(--cyan); }
+    .brand:hover { text-decoration: none; }
+    .nav-links { display: flex; gap: 4px; list-style: none; }
+    .nav-links a {
+      color: var(--cyan-soft); padding: 8px 12px; border-radius: 8px;
+      font-size: .95rem; font-weight: 600;
+    }
+    .nav-links a:hover, .nav-links a.active { color: #fff; background: rgba(255,255,255,.10); text-decoration: none; }
+    .nav-toggle {
+      display: none; background: none; border: 1px solid rgba(255,255,255,.35);
+      color: #fff; border-radius: 8px; padding: 6px 12px; font-size: 1.1rem; cursor: pointer;
+    }
 
-            <!-- Experience -->
-            <section class="resume-section" id="experience">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Experience</h2>
+    /* ---------- Hero ---------- */
+    .hero {
+      background: linear-gradient(115deg, var(--navy) 0%, #123E73 48%, var(--royal) 100%);
+      color: #fff;
+      padding: 76px 20px 84px;
+    }
+    .hero-inner {
+      max-width: 1120px; margin: 0 auto;
+      display: flex; gap: 48px; align-items: center; flex-wrap: wrap;
+    }
+    .hero-text { flex: 1 1 520px; }
+    .eyebrow {
+      display: inline-block; font-size: .82rem; font-weight: 700; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--cyan);
+      border: 1px solid rgba(96, 205, 255, .45); border-radius: 999px;
+      padding: 6px 14px; margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(2.1rem, 5vw, 3.4rem); line-height: 1.08;
+      font-weight: 900; letter-spacing: -.5px; margin-bottom: 10px;
+    }
+    .hero h1 .accent { color: var(--cyan); }
+    .hero .role { font-size: clamp(1.15rem, 2.4vw, 1.5rem); font-weight: 700; color: #EAF3FF; margin-bottom: 16px; }
+    .hero p.lede { font-size: 1.08rem; color: var(--cyan-soft); max-width: 620px; margin-bottom: 26px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; font-weight: 700; font-size: .98rem;
+      padding: 12px 22px; border-radius: 999px; border: 2px solid transparent;
+      transition: transform .12s ease, box-shadow .12s ease;
+    }
+    .btn:hover { text-decoration: none; transform: translateY(-1px); }
+    .btn-primary { background: var(--cyan); color: var(--navy); box-shadow: 0 8px 22px rgba(96,205,255,.35); }
+    .btn-outline { border-color: rgba(255,255,255,.55); color: #fff; }
+    .btn-outline:hover { background: rgba(255,255,255,.10); }
+    .hero-meta { margin-top: 22px; font-size: .92rem; color: var(--cyan-soft); }
+    .hero-meta strong { color: #fff; }
+    .hero-photo { flex: 0 0 240px; margin: 0 auto; text-align: center; }
+    .photo-ring {
+      width: 240px; height: 240px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--cyan), var(--royal-light));
+      padding: 6px; margin: 0 auto; box-shadow: 0 18px 44px rgba(0,0,0,.35);
+      position: relative; overflow: hidden;
+    }
+    .photo-ring .monogram {
+      position: absolute; inset: 6px; border-radius: 50%;
+      background: var(--navy-2); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 3.4rem; font-weight: 900; letter-spacing: 1px;
+    }
+    .photo-ring img {
+      position: absolute; inset: 6px; width: calc(100% - 12px); height: calc(100% - 12px);
+      object-fit: cover; border-radius: 50%;
+    }
+    .photo-caption { margin-top: 14px; font-size: .85rem; color: var(--cyan-soft); }
 
+    /* ---------- Sections ---------- */
+    section { padding: 72px 20px; }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .section-head { max-width: 720px; margin-bottom: 36px; }
+    .section-head h2 {
+      font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 900;
+      letter-spacing: -.4px; margin-bottom: 8px;
+    }
+    .section-head h2::after {
+      content: ""; display: block; width: 56px; height: 4px; border-radius: 2px;
+      background: var(--cyan); margin-top: 12px;
+    }
+    .section-head p { color: var(--muted); font-size: 1.05rem; }
+    section.alt { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 
-                        <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-      <div class="flex-grow-1">
-        <h3 class="mb-0">Data Analyst Intern</h3>
-        <div class="subheading mb-3">MIS Department – Shaukat Khanum Memorial Cancer Hospital & Research Centre, Lahore</div>
-        <p>Currently working as a Data Analyst Intern in the MIS Department, focusing on data cleaning, exploratory data analysis, visualization, and generating actionable insights to support healthcare decision-making.
-        Contributing to real-world projects, applying advanced skills in SQL, Python, Power BI, and Machine Learning.</p>
-      </div>
-      <div class="flex-shrink-0"><span class="text-primary">July 2025 – Present (6 Months)</span></div>
+    /* Reveal on scroll */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    /* ---------- About ---------- */
+    .about-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 32px; align-items: start; }
+    .about-grid p { margin-bottom: 14px; color: #33465F; }
+    .about-grid p strong { color: var(--ink); }
+    .fact-card {
+      background: var(--navy); color: #fff; border-radius: var(--radius);
+      padding: 26px; box-shadow: var(--shadow);
+    }
+    .fact-card h3 { font-size: 1rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--cyan); margin-bottom: 16px; }
+    .fact-card ul { list-style: none; }
+    .fact-card li { padding: 9px 0; border-top: 1px solid rgba(255,255,255,.14); font-size: .97rem; }
+    .fact-card li:first-child { border-top: none; }
+    .fact-card li span { color: var(--cyan-soft); display: block; font-size: .85rem; }
+
+    /* ---------- Projects ---------- */
+    .projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 22px; }
+    .card {
+      background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 26px; box-shadow: var(--shadow);
+      display: flex; flex-direction: column; gap: 10px;
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(10,37,64,.14); }
+    .badge-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .badge {
+      font-size: .75rem; font-weight: 800; letter-spacing: .6px; text-transform: uppercase;
+      padding: 4px 10px; border-radius: 999px;
+    }
+    .badge-live { background: #E7F9EE; color: #137A3B; }
+    .badge-done { background: #E8EEFB; color: #1D4ED8; }
+    .badge-proto { background: #FFF4E0; color: #9A6200; }
+    .card h3 { font-size: 1.22rem; font-weight: 800; line-height: 1.3; }
+    .card p { color: var(--muted); font-size: .97rem; flex: 1; }
+    .metrics {
+      background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+      padding: 10px 14px; font-size: .9rem; color: var(--ink);
+    }
+    .metrics strong { color: var(--royal); }
+    .tags { display: flex; gap: 6px; flex-wrap: wrap; list-style: none; }
+    .tags li {
+      font-size: .8rem; font-weight: 700; color: var(--navy);
+      background: var(--cyan-soft); border-radius: 999px; padding: 3px 10px;
+    }
+    .card-links { display: flex; gap: 16px; flex-wrap: wrap; font-weight: 700; font-size: .93rem; margin-top: 4px; }
+
+    /* ---------- Skills ---------- */
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 22px; }
+    .skill-group { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); }
+    .skill-group h3 { font-size: 1.05rem; font-weight: 800; margin-bottom: 14px; color: var(--navy); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
+    .chips li {
+      background: var(--bg); border: 1px solid var(--line); color: var(--ink);
+      font-weight: 600; font-size: .9rem; border-radius: 999px; padding: 6px 13px;
+    }
+    .chips li.learning { border-style: dashed; color: var(--muted); }
+
+    /* ---------- Timeline ---------- */
+    .timeline { list-style: none; position: relative; padding-left: 26px; border-left: 3px solid var(--cyan); }
+    .timeline li { position: relative; padding: 0 0 30px 18px; }
+    .timeline li:last-child { padding-bottom: 0; }
+    .timeline li::before {
+      content: ""; position: absolute; left: -34px; top: 4px;
+      width: 14px; height: 14px; border-radius: 50%;
+      background: var(--royal); border: 3px solid #fff; box-shadow: 0 0 0 2px var(--cyan);
+    }
+    .timeline .when { font-size: .85rem; font-weight: 800; letter-spacing: .5px; color: var(--royal); text-transform: uppercase; }
+    .timeline h3 { font-size: 1.12rem; font-weight: 800; margin: 2px 0; }
+    .timeline .org { color: var(--muted); font-weight: 600; }
+    .timeline p { color: var(--muted); font-size: .96rem; margin-top: 4px; }
+
+    /* ---------- Education ---------- */
+    .edu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; }
+    .edu-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); }
+    .edu-card .degree { font-size: 1.15rem; font-weight: 800; }
+    .edu-card .school { color: var(--royal); font-weight: 700; margin: 2px 0 8px; }
+    .edu-card p { color: var(--muted); font-size: .96rem; }
+
+    /* ---------- Services ---------- */
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 22px; }
+    .service { background: var(--navy); color: #fff; border-radius: var(--radius); padding: 26px; }
+    .service h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 8px; color: var(--cyan); }
+    .service p { color: var(--cyan-soft); font-size: .96rem; }
+
+    /* ---------- Contact / footer ---------- */
+    .contact { text-align: center; }
+    .contact .big { font-size: clamp(1.5rem, 3.4vw, 2.2rem); font-weight: 900; letter-spacing: -.4px; }
+    .contact p { color: var(--muted); max-width: 640px; margin: 10px auto 24px; }
+    .social-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    footer {
+      background: var(--navy); color: var(--cyan-soft);
+      padding: 28px 20px; text-align: center; font-size: .9rem;
+    }
+    footer a { color: #fff; }
+
+    @media (max-width: 820px) {
+      .about-grid { grid-template-columns: 1fr; }
+      .nav-toggle { display: block; }
+      .nav-links {
+        display: none; position: absolute; top: 62px; right: 0; left: 0;
+        background: var(--navy); flex-direction: column; padding: 10px 20px 16px;
+        border-bottom: 1px solid rgba(255,255,255,.12);
+      }
+      .nav-links.open { display: flex; }
+      .hero { padding: 56px 20px 64px; }
+      .hero-photo { flex-basis: 100%; order: -1; }
+      .photo-ring { width: 180px; height: 180px; }
+      .photo-ring .monogram { font-size: 2.6rem; }
+      section { padding: 56px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top">Muhammad Yousaf Khan <span>| DS &amp; ML</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </div>
+  </header>
 
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Primary School Teacher (PST, BPS-14)</h3>
-                            <div class="subheading mb-3">Punjab School Education Department</div>
-                            <p>
-                                7+ years of teaching and mentoring experience. Designed and delivered computer science and math-related lessons.
-                                Guided students in adopting modern tools, AI applications, and problem-solving approaches.
-                            </p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">July 2017 – Present</span></div>
-                    </div>
-
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Freelance Data Scientist & Developer</h3>
-                            <div class="subheading mb-3">Self-employed</div>
-                            <p>
-                                Built machine learning models, conducted EDA, and developed Flask-based applications.
-                                Projects include <strong>CarAdvisor AI</strong> (end-to-end ML project), EDA dashboards, and predictive modeling tasks.
-                            </p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">2023 – Present</span></div>
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-
-            <!-- Education -->
-            <section class="resume-section" id="education">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Education</h2>
-
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Alhamd Islamic University, Islamabad</h3>
-                            <div class="subheading mb-3">MS Computer Science</div>
-                            <p>Specialization: Machine Learning & Deep Learning</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">2022 – 2024</span></div>
-                    </div>
-
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">University of Sargodha (Mianwali Campus)</h3>
-                            <div class="subheading mb-3">BS (Hons) Computer Science</div>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">2012 – 2016</span></div>
-                    </div>
-
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Allama Iqbal Open University</h3>
-                            <div class="subheading mb-3">B.Ed. & M.Ed.</div>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">2018 – 2021</span></div>
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-
-            <!-- Skills -->
-            <section class="resume-section" id="skills">
-                <div class="resume-section-content">
-            <section class="resume-section" id="skills">
-                <div class="resume-section-content">
-                     <h2 class="mb-5">Skills</h2>
-
-    <!-- Data Cleaning -->
-    <div class="subheading mb-3">Data Cleaning & Preprocessing</div>
-    <ul class="list-inline dev-icons">
-      <li class="list-inline-item"><i class="fab fa-python" style="color:#3776AB;" title="Python"></i></li>
-      <li class="list-inline-item"><i class="fas fa-project-diagram" style="color:#17A2B8;" title="Pandas"></i></li>
-      <li class="list-inline-item"><i class="fas fa-database" style="color:#00618A;" title="SQL"></i></li>
-    </ul>
-
-    <!-- Exploratory Data Analysis (EDA) -->
-    <div class="subheading mb-3">Exploratory Data Analysis (EDA)</div>
-    <ul class="list-inline dev-icons">
-      <li class="list-inline-item"><i class="fab fa-python" style="color:#3776AB;" title="NumPy"></i></li>
-      <li class="list-inline-item"><i class="fas fa-chart-line" style="color:#D35400;" title="Matplotlib"></i></li>
-      <li class="list-inline-item"><i class="fas fa-chart-bar" style="color:#3498DB;" title="Seaborn"></i></li>
-    </ul>
-
-    <!-- Data Visualization -->
-    <div class="subheading mb-3">Data Visualization</div>
-    <ul class="list-inline dev-icons">
-      <li class="list-inline-item"><i class="fas fa-chart-pie" style="color:#F2C811;" title="Power BI"></i></li>
-      <li class="list-inline-item"><i class="fas fa-project-diagram" style="color:#17A2B8;" title="EDA Dashboards"></i></li>
-    </ul>
-
-    <!-- Machine Learning -->
-    <div class="subheading mb-3">Machine Learning & AI</div>
-    <ul class="list-inline dev-icons">
-      <li class="list-inline-item"><i class="fas fa-brain" style="color:#8E44AD;" title="Scikit-learn"></i></li>
-      <li class="list-inline-item"><i class="fas fa-robot" style="color:#2ECC71;" title="Deep Learning"></i></li>
-    </ul>
-
-    <!-- Deployment -->
-    <div class="subheading mb-3">Model Deployment</div>
-    <ul class="list-inline dev-icons">
-      <li class="list-inline-item"><i class="fas fa-flask" style="color:#000;" title="Flask"></i></li>
-      <li class="list-inline-item"><i class="fab fa-bootstrap" style="color:#7952B3;" title="Bootstrap"></i></li>
-      <li class="list-inline-item"><i class="fab fa-docker" style="color:#2496ED;" title="Docker"></i></li>
-      <li class="list-inline-item"><i class="fab fa-aws" style="color:#FF9900;" title="AWS"></i></li>
-    </ul>
-
-    <!-- Tools & Extra Skills -->
-    <div class="subheading mb-3">Other Tools & Skills</div>
-    <ul class="list-inline dev-icons">
-      <li class="list-inline-item"><i class="fab fa-git-alt" style="color:#F05032;" title="Git"></i></li>
-      <li class="list-inline-item"><i class="fab fa-github" style="color:#333;" title="GitHub"></i></li>
-      <li class="list-inline-item"><i class="fas fa-file-word" style="color:#2B579A;" title="MS Office"></i></li>
-      <li class="list-inline-item"><i class="fas fa-paint-brush" style="color:#E44D26;" title="Photoshop/CorelDraw"></i></li>
-    </ul>
-
-  </div>
-</section>
-
-
-                    <div class="subheading mb-3">Workflow</div>
-                    <ul class="fa-ul mb-0">
-                        <li><span class="fa-li"><i class="fas fa-check"></i></span> Data Cleaning, EDA & Feature Engineering</li>
-                        <li><span class="fa-li"><i class="fas fa-check"></i></span> Machine Learning & Deep Learning</li>
-                        <li><span class="fa-li"><i class="fas fa-check"></i></span> Flask Web Development</li>
-                        <li><span class="fa-li"><i class="fas fa-check"></i></span> SQL & Power BI Dashboards</li>
-                    </ul>
-                </div>
-            </section>
-            <hr class="m-0" />
-
-            <!-- Interests -->
-            <section class="resume-section" id="interests">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Interests</h2>
-                    <p>
-                        Outside of work, I enjoy playing cricket, learning new AI/IT tools online, and solving real-world problems with AI-powered solutions.
-                        I also like exploring new technologies, designing IT projects, and mentoring students.
-                    </p>
-                </div>
-            </section>
-            <hr class="m-0" />
-
-            <!-- Awards -->
-            <section class="resume-section" id="awards">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Awards & Certifications</h2>
-                    <ul class="fa-ul mb-0">
-                        <li><span class="fa-li"><i class="fas fa-certificate text-warning"></i></span> Codebasics Data Science Roadmap (in progress, 2024)</li>
-                        <li><span class="fa-li"><i class="fas fa-certificate text-warning"></i></span> HTML, CSS, JavaScript – Apna College (2023)</li>
-                        <li><span class="fa-li"><i class="fas fa-certificate text-warning"></i></span> Professional Teaching Certifications – B.Ed. & M.Ed.</li>
-                    </ul>
-                </div>
-            </section>
+  <!-- Hero -->
+  <div class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="eyebrow">Open to freelance projects &amp; remote roles</span>
+        <h1>Muhammad<br />Yousaf <span class="accent">Khan</span></h1>
+        <div class="role">Data Scientist &amp; Machine Learning Engineer</div>
+        <p class="lede">I help businesses turn data into decisions — and working ML models into live tools. Proof, not promises: the projects below are real, with code you can read and a live app you can try.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://vehicle-price-estimator-vhwx.onrender.com/" target="_blank" rel="noopener">Try the Live App</a>
+          <a class="btn btn-outline" href="https://github.com/yusiKhan" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/yusi/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
+        <p class="hero-meta">Based in <strong>Mianwali, Punjab, Pakistan</strong> &middot; Working remotely, worldwide</p>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-ring">
+          <div class="monogram">MYK</div>
+          <img src="static/img/profile.jpg" alt="Muhammad Yousaf Khan" onerror="this.remove()" />
+        </div>
+        <p class="photo-caption">MS Computer Science &middot; Machine Learning</p>
+      </div>
+    </div>
+  </div>
 
-        <!-- Bootstrap core JS -->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS -->
-        <script src="static/scripts.js"></script>
-    </body>
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>About</h2>
+        <p>A data scientist who ships — from raw data to a model your team can actually use.</p>
+      </div>
+      <div class="about-grid">
+        <div class="reveal">
+          <p>I am a <strong>Data Scientist &amp; Machine Learning Engineer</strong> with an MS in Computer Science (Machine Learning specialization) from Alhamd Islamic University, and <strong>8+ years</strong> as a Data Administrator &amp; STEM Educator with the School Education Department, Government of Punjab — where I manage data for 500+ people and automate reporting with Python.</p>
+          <p>Alongside my day job I completed data science internships at <strong>DecodeLabs</strong> and <strong>Shaukat Khanum Memorial Cancer Hospital</strong>, building the projects on this page: fraud detection with honest, imbalanced-data metrics; customer segmentation with documented personas; and a live car-price prediction app anyone can try.</p>
+          <p>My rule for machine learning: <strong>the right metric beats a flattering one.</strong> Accuracy means little on imbalanced data — so I report what actually matters, and I deploy models as simple web apps instead of leaving them in notebooks.</p>
+          <p>I am currently building AI-agent and automation skills (working prototype: a multi-MCP personal ops assistant) and I am open to freelance data work and remote roles.</p>
+        </div>
+        <aside class="fact-card reveal">
+          <h3>At a glance</h3>
+          <ul>
+            <li>MS Computer Science, ML specialization<span>Alhamd Islamic University · Spring 2022–Fall 2023 · CGPA 3.48</span></li>
+            <li>Data Administrator &amp; STEM Educator<span>School Education Department, Punjab · since 2017</span></li>
+            <li>Data Science Internships<span>DecodeLabs · Shaukat Khanum Memorial Cancer Hospital</span></li>
+            <li>Live ML app in production<span>AutoValuate AI — car price prediction</span></li>
+            <li>Freelance on Fiverr<span>Username: yousafkhan799</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Projects</h2>
+        <p>Real work, with the code and the numbers. Every metric below comes from the project itself — no invented results.</p>
+      </div>
+      <div class="projects-grid">
+
+        <article class="card reveal">
+          <div class="badge-row"><span class="badge badge-live">Live</span><span class="badge badge-done">Completed</span></div>
+          <h3>AutoValuate AI — Vehicle Price Estimator</h3>
+          <p>End-to-end ML app that estimates used-car prices from raw vehicle inputs. A scikit-learn pipeline served by a Flask app with a dynamic form generated from the feature schema — deployed and free to try.</p>
+          <div class="metrics">Status: <strong>deployed &amp; live</strong> on Render</div>
+          <ul class="tags"><li>Python</li><li>scikit-learn</li><li>Flask</li><li>Render</li></ul>
+          <div class="card-links">
+            <a href="https://vehicle-price-estimator-vhwx.onrender.com/" target="_blank" rel="noopener">Try the live app &rarr;</a>
+            <a href="https://github.com/yusiKhan/Vehicle_Price_Estimator" target="_blank" rel="noopener">Code on GitHub &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="badge-row"><span class="badge badge-done">Completed</span><span class="badge badge-done">Internship</span></div>
+          <h3>Credit Card Fraud Detection</h3>
+          <p>Fraud detection on highly imbalanced transaction data (fraud: only 0.58%). Built with XGBoost, SMOTE and class weighting, a time-based train/test split to prevent leakage, and SHAP for explanation.</p>
+          <div class="metrics">XGBoost: <strong>ROC-AUC 0.9968</strong> &middot; fraud recall <strong>79%</strong> &middot; precision <strong>69%</strong></div>
+          <ul class="tags"><li>Python</li><li>XGBoost</li><li>SMOTE</li><li>SHAP</li></ul>
+          <div class="card-links">
+            <a href="https://github.com/yusiKhan/Credit-Card-Fraud-detection-system-DECODELABS" target="_blank" rel="noopener">Code on GitHub &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="badge-row"><span class="badge badge-done">Completed</span><span class="badge badge-done">Internship</span></div>
+          <h3>Customer Segmentation</h3>
+          <p>Unsupervised learning on customer data to find meaningful groups for targeted marketing. PCA (95% variance) followed by K-Means with Elbow + Silhouette selection — clusters turned into documented customer personas.</p>
+          <div class="metrics">Output: <strong>documented personas</strong> + saved models for reuse</div>
+          <ul class="tags"><li>Python</li><li>PCA</li><li>K-Means</li><li>scikit-learn</li></ul>
+          <div class="card-links">
+            <a href="https://github.com/yusiKhan/Customer-Segmentation-Using-Unsupervised-Learning-DECODELABS" target="_blank" rel="noopener">Code on GitHub &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="badge-row"><span class="badge badge-done">Completed</span><span class="badge badge-done">Internship</span></div>
+          <h3>E-Commerce Orders Analysis</h3>
+          <p>Turned messy raw e-commerce order data into a clean, ML-ready dataset. Exploratory analysis and feature engineering on 500+ orders, with Pareto analysis to surface inventory and revenue insights.</p>
+          <div class="metrics">Scope: <strong>500+ orders</strong> &middot; EDA + feature engineering</div>
+          <ul class="tags"><li>Python</li><li>Pandas</li><li>EDA</li><li>Feature Engineering</li></ul>
+          <div class="card-links">
+            <a href="https://github.com/yusiKhan/E-Commerce-Orders-Analysis-DECODELABS" target="_blank" rel="noopener">Code on GitHub &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="badge-row"><span class="badge badge-done">Completed</span></div>
+          <h3>Telecom Churn Prediction App</h3>
+          <p>Predicts which telecom customers are likely to leave, so a business can act before they do. Full pipeline — EDA, SMOTE for imbalance, Random Forest + XGBoost tuned with GridSearchCV — deployed as a Flask web app.</p>
+          <div class="metrics">Models: <strong>Random Forest + XGBoost</strong> with GridSearchCV</div>
+          <ul class="tags"><li>Python</li><li>XGBoost</li><li>Flask</li><li>SMOTE</li></ul>
+          <div class="card-links">
+            <a href="https://github.com/yusiKhan/telecom-churn-flask-app" target="_blank" rel="noopener">Code on GitHub &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="badge-row"><span class="badge badge-proto">Working Prototype</span></div>
+          <h3>Personal Ops Assistant — Multi-MCP AI Agent</h3>
+          <p>A working prototype AI agent that replaces manual checking of Calendar, Gmail and Notion with one natural-language chat interface. Three custom MCP servers, local (Ollama) and Claude orchestrators, and a Streamlit UI.</p>
+          <div class="metrics">Stack: <strong>3 custom MCP servers</strong> &middot; Streamlit UI &middot; Ollama + Claude</div>
+          <ul class="tags"><li>Python</li><li>MCP</li><li>AI Agents</li><li>Streamlit</li></ul>
+          <div class="card-links">
+            <a href="https://github.com/yusiKhan/personal-ops-assistant" target="_blank" rel="noopener">Code on GitHub &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Skills</h2>
+        <p>The tools I use every day — and the ones I am actively deepening.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <h3>Programming &amp; Data</h3>
+          <ul class="chips"><li>Python</li><li>SQL</li><li>Pandas</li><li>NumPy</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Machine Learning</h3>
+          <ul class="chips"><li>Machine Learning</li><li>Exploratory Data Analysis</li><li class="learning">Deep Learning (learning)</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Visualization &amp; BI</h3>
+          <ul class="chips"><li>Matplotlib</li><li>Seaborn</li><li>Power BI</li><li>Excel</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Deployment</h3>
+          <ul class="chips"><li>Flask</li><li>Git</li><li>GitHub Pages</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Experience</h2>
+        <p>Data work in education, healthcare, and freelance — the same discipline everywhere: clean data, honest metrics, usable results.</p>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <div class="when">Jul 2017 — Present</div>
+          <h3>Data Administrator &amp; STEM Educator</h3>
+          <div class="org">School Education Department, Government of Punjab</div>
+          <p>Manage data for 500+ people and automate reporting with Python, alongside teaching primary students and mentoring colleagues on practical AI tools.</p>
+        </li>
+        <li class="reveal">
+          <div class="when">Jul 2025 — Dec 2025</div>
+          <h3>Data Science Intern</h3>
+          <div class="org">Shaukat Khanum Memorial Cancer Hospital &amp; Research Centre, Lahore</div>
+          <p>Data science internship in a healthcare setting — data cleaning, exploratory analysis and reporting to support decision-making.</p>
+        </li>
+        <li class="reveal">
+          <div class="when">Jun 2026 — Jul 2026</div>
+          <h3>Data Science Intern</h3>
+          <div class="org">DecodeLabs</div>
+          <p>Built the fraud detection, customer segmentation and e-commerce analysis projects featured above — from raw data to documented, reproducible results.</p>
+        </li>
+        <li class="reveal">
+          <div class="when">Freelance</div>
+          <h3>Freelance Data Scientist</h3>
+          <div class="org">Fiverr — username: yousafkhan799</div>
+          <p>Data analysis, machine learning models and simple web applications for clients — the same services listed below.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Education</h2>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card reveal">
+          <div class="degree">MS in Computer Science</div>
+          <div class="school">Alhamd Islamic University, Islamabad</div>
+          <p>Spring 2022 — Fall 2023 &middot; Specialization: Machine Learning &amp; Deep Learning &middot; CGPA 3.48</p>
+        </div>
+        <div class="edu-card reveal">
+          <div class="degree">BS (Hons) in Computer Science</div>
+          <div class="school">University of Sargodha</div>
+          <p>2012 — 2016</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>What I can do for you</h2>
+        <p>Freelance services — first step is always an honest assessment of your data and your problem.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service reveal">
+          <h3>Data Analysis &amp; EDA</h3>
+          <p>Clean, explore and explain your data in plain language — with charts and findings you can act on.</p>
+        </div>
+        <div class="service reveal">
+          <h3>Machine Learning Models</h3>
+          <p>Classification, segmentation and prediction — built with the right metrics for your data, not vanity numbers.</p>
+        </div>
+        <div class="service reveal">
+          <h3>Live ML Web Apps</h3>
+          <p>Your model as a simple web app your team or customers can actually use — like the AutoValuate AI app above.</p>
+        </div>
+        <div class="service reveal">
+          <h3>AI Agents &amp; Automation</h3>
+          <p>Python automation and AI-agent workflows that remove repetitive manual work. (Working prototype available — see Personal Ops Assistant.)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="wrap reveal">
+      <h2 class="big">Have a data problem?</h2>
+      <p>Message me with it — I reply with an honest assessment first, not a sales pitch. Open to freelance projects and remote roles.</p>
+      <div class="social-row">
+        <a class="btn btn-primary" href="mailto:kyousaf733@gmail.com">Email Me</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/yusi/" target="_blank" rel="noopener" style="border-color: var(--royal); color: var(--royal);">LinkedIn</a>
+        <a class="btn btn-outline" href="https://github.com/yusiKhan" target="_blank" rel="noopener" style="border-color: var(--royal); color: var(--royal);">GitHub</a>
+      </div>
+      <p style="margin-top: 22px; font-size: .95rem;">Also on Fiverr: <strong>yousafkhan799</strong> &middot; Mianwali, Punjab, Pakistan</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; <span id="year">2026</span> Muhammad Yousaf Khan &middot; Data Scientist &amp; Machine Learning Engineer &middot;
+    <a href="https://github.com/yusiKhan" target="_blank" rel="noopener">GitHub</a> &middot;
+    <a href="https://www.linkedin.com/in/yusi/" target="_blank" rel="noopener">LinkedIn</a>
+  </footer>
+
+  <script>
+    // Mobile nav
+    var toggle = document.getElementById('navToggle');
+    var links = document.getElementById('navLinks');
+    toggle.addEventListener('click', function () {
+      var open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    links.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () { links.classList.remove('open'); });
+    });
+
+    // Scroll reveal
+    var revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.08 });
+      revealEls.forEach(function (el) { io.observe(el); });
+    } else {
+      revealEls.forEach(function (el) { el.classList.add('visible'); });
+    }
+
+    // Active nav link on scroll
+    var sections = ['about', 'projects', 'skills', 'experience', 'education', 'contact']
+      .map(function (id) { return document.getElementById(id); });
+    var navAnchors = links.querySelectorAll('a');
+    function onScroll() {
+      var pos = window.scrollY + 90, current = null;
+      sections.forEach(function (s) { if (s && s.offsetTop <= pos) current = s.id; });
+      navAnchors.forEach(function (a) {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+      });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
 </html>
